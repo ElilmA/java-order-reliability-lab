@@ -1,0 +1,15 @@
+target/
+.idea/
+.vscode/
+*.iml
+*.log
+.env*
+*.db
+*.sqlite*
+*.pem
+*.key
+*.p12
+*.pfx
+.ai/
+memory-bank/
+
